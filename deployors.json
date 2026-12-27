@@ -1,0 +1,10 @@
+{
+  "name": "طرد | متجر متعدد الأقسام",
+  "entry": "index.html",
+  "format": "static-html",
+  "files": [
+    "index.html",
+    "README.md",
+    "deployors.json"
+  ]
+}
